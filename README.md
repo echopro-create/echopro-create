@@ -1,11 +1,21 @@
 ### Hi, I'm Illia 👋
 
-I build **[Elkvart](https://elkvart.se)** – Swedish electricity prices, quarter by quarter, for all four price areas (SE1–SE4).
-Elkvart shows what a kWh really costs right now, today and tomorrow, and when it is cheapest to run the dishwasher or charge the car.
+Independent developer in Sweden. I build iPhone apps and websites that answer one everyday question well – and keep them fast, honest and free of clutter.
 
-- 🌐 **Web:** [elkvart.se](https://elkvart.se)
-- 📱 **iPhone and iPad:** [Elkvart on the App Store](https://apps.apple.com/se/app/elkvart-elpris-idag-just-nu/id6835058758) – widgets, Live Activities, Siri and price alerts
-- 🤖 **AI assistants:** [elkvart-mcp](https://github.com/echopro-create/elkvart-mcp) – a free, open MCP server for Claude, ChatGPT and other assistants  
-  [![mcptry](https://mcptry.com/badge/se.elkvart/prices)](https://mcptry.com/servers/se.elkvart/prices)
+#### Apps
 
-Based in Sweden. Data: day-ahead prices via elprisetjustnu.se and the ENTSO-E Transparency Platform.
+- ⚡ **[Elkvart](https://elkvart.se)** – Swedish electricity prices quarter by quarter for SE1–SE4: what a kWh costs right now, today and tomorrow, and when it is cheapest to run the dishwasher or charge the car. [App Store](https://apps.apple.com/se/app/elkvart-elpris-idag-just-nu/id6835058758) · [web](https://elkvart.se)
+- 🗑️ **[Sopdag](https://sopdag.se)** – bin collection days for your address in Sweden, a sorting guide and recycling centres with opening hours. [App Store](https://apps.apple.com/se/app/sopdag-soph%C3%A4mtning-sopor/id6839588050) · [web](https://sopdag.se)
+- 🌱 **Outpouch** – help to quit nicotine pouches and snus. Coming soon.
+
+#### For AI assistants
+
+Free, open MCP servers, so Claude, ChatGPT and other assistants can answer with real data:
+
+- [elkvart-mcp](https://github.com/echopro-create/elkvart-mcp) – live Swedish electricity prices [![mcptry](https://mcptry.com/badge/se.elkvart/prices)](https://mcptry.com/servers/se.elkvart/prices)
+- [sopdag-mcp](https://github.com/echopro-create/sopdag-mcp) – Swedish bin collection days and recycling
+
+#### Websites
+
+- 🪴 [krukodlaren.se](https://krukodlaren.se) – growing vegetables and herbs in pots and on the balcony (Swedish)
+- 📺 [lampa.help](https://lampa.help) and [pristavka.help](https://pristavka.help) – guides for Android TV boxes and Smart TV apps (Russian)
